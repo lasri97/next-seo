@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: Next SEO
+message: >-
+  If you use this software, please cite it using the metadata from this file.
+  Next SEO is a renamed derivative of claude-seo by Daniel Agrici (MIT).
+type: software
+authors:
+  - alias: lasri97
+    website: 'https://github.com/lasri97'
+  - alias: AgriciDaniel
+    given-names: Daniel
+    family-names: Agrici
+    website: 'https://agricidaniel.com'
+repository-code: 'https://github.com/lasri97/next-seo'
+url: 'https://github.com/lasri97/next-seo'
+license: MIT
+version: 2.2.4
+date-released: '2026-07-20'
+references:
+  - type: software
+    title: claude-seo
+    authors:
+      - alias: AgriciDaniel
+        given-names: Daniel
+        family-names: Agrici
+    repository-code: 'https://github.com/AgriciDaniel/claude-seo'
+    license: MIT
+keywords:
+  - seo
+  - claude-code
+  - ai-tools
+  - schema-markup
+  - e-e-a-t
+  - geo

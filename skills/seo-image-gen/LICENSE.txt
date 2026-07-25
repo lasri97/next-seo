@@ -1,0 +1,5 @@
+MIT License - see repository root LICENSE file for complete terms.
+
+Copyright (c) 2026 agricidaniel (original work, https://github.com/AgriciDaniel/claude-seo)
+Copyright (c) 2026 lasri97 (Next SEO)
+https://github.com/lasri97/next-seo

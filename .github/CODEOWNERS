@@ -1,0 +1,33 @@
+# CODEOWNERS for next-seo
+#
+# Every change to this repository routes review to @lasri97.
+# Sections below let us call out security-critical paths so a future
+# co-maintainer cannot accidentally land a change without the right
+# eyes on it.
+
+# Default owner — every file unless overridden below.
+*                                   @lasri97
+
+# Security-critical: SSRF + DNS rebinding + credential handling.
+scripts/url_safety.py               @lasri97
+scripts/google_auth.py              @lasri97
+scripts/backlinks_auth.py           @lasri97
+scripts/render_page.py              @lasri97
+scripts/fetch_page.py               @lasri97
+scripts/capture_screenshot.py       @lasri97
+tests/test_url_safety.py            @lasri97
+SECURITY.md                         @lasri97
+
+# Release + distribution: install scripts and version pinning are the
+# supply-chain surface.
+install.sh                          @lasri97
+install.ps1                         @lasri97
+.claude-plugin/plugin.json          @lasri97
+.claude-plugin/marketplace.json     @lasri97
+requirements.txt                    @lasri97
+pyproject.toml                      @lasri97
+CITATION.cff                        @lasri97
+
+# CI / governance.
+.github/                            @lasri97
+tests/test_manifest_consistency.py  @lasri97

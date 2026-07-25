@@ -1,0 +1,26 @@
+[project]
+name = "next-seo"
+version = "2.2.4"
+description = "Comprehensive SEO analysis skill for Claude Code"
+requires-python = ">=3.10"
+license = "MIT"
+readme = "README.md"
+authors = [
+  {name = "lasri97"}
+]
+maintainers = [
+  {name = "lasri97"}
+]
+keywords = ["seo", "claude-code", "ai-tools", "schema-markup", "e-e-a-t", "geo"]
+
+[project.urls]
+Homepage = "https://github.com/lasri97/next-seo"
+Repository = "https://github.com/lasri97/next-seo"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]
