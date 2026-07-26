@@ -62,20 +62,23 @@ screenshots/*
 # The SVGs themselves under assets/ ship; the PNGs are scratch references.
 branding/*.png
 
-# Temporary analysis files
-*-AUDIT-REPORT.md
-*-ACTION-PLAN.md
-FULL-AUDIT-REPORT.md
-ACTION-PLAN.md
-GEO-ANALYSIS.md
-SCHEMA-REPORT.md
-SITEMAP-REPORT*.md
-VALIDATION-REPORT.md
+# Temporary analysis files. Root-anchored on purpose: git sets
+# core.ignorecase=true on Windows and macOS, so an unanchored
+# `*-AUDIT-REPORT.md` also swallows shipped lowercase files such as
+# skills/seo-google/assets/templates/cwv-audit-report.md.
+/*-AUDIT-REPORT.md
+/*-ACTION-PLAN.md
+/FULL-AUDIT-REPORT.md
+/ACTION-PLAN.md
+/GEO-ANALYSIS.md
+/SCHEMA-REPORT.md
+/SITEMAP-REPORT*.md
+/VALIDATION-REPORT.md
 
 # Generated artifacts from audits
 charts/
 *.pdf
-report.html
+/report.html
 generated-schema.json
 rankenstein-schema-audit.md
 capture_closeups.py
@@ -91,8 +94,8 @@ firebase-debug.*.log
 scripts/mobile_analysis.py
 
 # Audit reports with alternate naming conventions
-sitemap-validation-report.md
-*-validation-report.md
+/sitemap-validation-report.md
+/*-validation-report.md
 
 # Temporary download directories
 claude-ads-main/
@@ -105,19 +108,19 @@ seo command demo.gif
 .github-audit/
 
 # Generated Google SEO reports
-Google-SEO-Report-*.html
-Google-SEO-Report-*.pdf
+/Google-SEO-Report-*.html
+/Google-SEO-Report-*.pdf
 
 # Claude Code local config (project-specific permissions, not for repo)
 .claude/
 .superpowers/
 
 # Site-specific analysis outputs
-LOCAL-SEO-ANALYSIS-*.md
-LOCAL-SEO-ANALYSIS-*.html
-GEO-ANALYSIS-*.md
-MAPS-ANALYSIS-*.md
-RELEASE-*.md
+/LOCAL-SEO-ANALYSIS-*.md
+/LOCAL-SEO-ANALYSIS-*.html
+/GEO-ANALYSIS-*.md
+/MAPS-ANALYSIS-*.md
+/RELEASE-*.md
 dirigo-seo-images-review.html
 
 # Site-specific scripts
@@ -129,20 +132,20 @@ indexnow-submit.sh
 # Generated cluster maps
 cluster-map.html
 !skills/seo-cluster/templates/cluster-map.html
-CLUSTER-REPORT*.md
+/CLUSTER-REPORT*.md
 
 # Generated SXO reports
-SXO-ANALYSIS*.md
+/SXO-ANALYSIS*.md
 
 # Generated drift reports
-DRIFT-REPORT*.md
-DRIFT-COMPARISON*.html
+/DRIFT-REPORT*.md
+/DRIFT-COMPARISON*.html
 
 # Generated e-commerce reports
-ECOMMERCE-ANALYSIS*.md
+/ECOMMERCE-ANALYSIS*.md
 
 # Generated setup guides
-Google-API-Setup-Guide-*.html
+/Google-API-Setup-Guide-*.html
 scripts/generate_setup_guide.py
 
 # Generated site builds
